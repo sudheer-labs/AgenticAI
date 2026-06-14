@@ -1,0 +1,10 @@
+requests
+openai
+python-dotenv
+langgraph
+langchain
+langchain-core
+langchain-openai
+langchain-text-splitters
+tavily
+trafilatura
