@@ -1,0 +1,15 @@
+openai>=1.95.0
+sqlalchemy>=2.0.35
+psycopg2-binary>=2.9.9
+pgvector>=0.3.6
+pymupdf>=1.26.0
+langchain-text-splitters>=0.3.0
+python-dotenv>=1.0.1
+fastapi>=0.116.0
+uvicorn>=0.35.0
+streamlit>=1.47.0
+pydantic>=2.11.0
+numpy
+langgraph
+langchain-core
+langchain-openai
