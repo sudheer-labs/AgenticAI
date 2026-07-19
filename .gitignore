@@ -1,0 +1,30 @@
+# Virtual environments
+venv/
+venv311/
+.venv/
+env/
+ENV/
+.env
+.env.*
+
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
